@@ -3609,5 +3609,13 @@
             "Barclays": 3.65,
             "Capital One": 3.35
         }
+    },
+    {
+        "date": "2026-12-28 05:07 PM CT",
+        "rates": {
+            "Apple": 3.75,
+            "Barclays": 3.65,
+            "Capital One": 3.35
+        }
     }
 ]
